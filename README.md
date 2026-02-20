@@ -1,4 +1,4 @@
-# Descritpion
+# Description
 
 Buttons and something with pic and assembler on Multisim simulator.
 
