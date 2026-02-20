@@ -1,7 +1,8 @@
 # Descritpion
 
-    Buttons and something with pic Multisim simulator on assembler.
-    ![gif preview](gif)
+Buttons and something with pic and assembler on Multisim simulator.
+
+![gif preview](gif.gif)
 
 # References
 
